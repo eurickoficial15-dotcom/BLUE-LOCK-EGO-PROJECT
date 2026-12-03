@@ -9,4 +9,3 @@
 
 ## Alpha 0.1
 - Initial menu, story intro, roster, tactical match, training and local save.
-- 
