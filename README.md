@@ -1,28 +1,40 @@
-# BLUE LOCK: EGO PROJECT — ALPHA 0.1
+BLUE LOCK: EGO PROJECT – ALPHA 0.3
 
-Protótipo inicial Android/WebView. Esta versão inclui:
-- Menu principal e apresentação narrativa original.
-- Elenco inicial inspirado no universo de Blue Lock (representações textuais, sem artes oficiais).
-- Partida 2D tática funcional com decisões, probabilidades, energia, foco e resultado.
-- Treino de atributos, progressão local e salvamento no dispositivo.
-- Efeitos sonoros sintetizados via Web Audio (sem arquivos de música protegidos).
-- Configurações simples de áudio e vibração visual.
-- Compilação APK via GitHub Actions.
+Protótipo Android desenvolvido com Java, WebView, HTML, CSS e JavaScript.
 
-## Gerar APK pelo celular
-1. Crie um repositório no GitHub.
-2. Envie o conteúdo desta pasta para a raiz do repositório, incluindo `.github/workflows/android.yml`.
-3. Abra Actions e aguarde `Build EGO PROJECT APK`.
-4. Baixe o artifact `EGO-PROJECT-ALPHA-APK`.
-5. Extraia o ZIP do artifact e instale `app-debug.apk`.
+Recursos desta versão
 
-## Testar sem APK
-Abra `app/src/main/assets/index.html` em um navegador moderno. O modo de áudio precisa de um toque inicial para ativar o áudio do navegador.
+- Menu principal com Story, Ideal Team, Team Match, Tournament, Training e EGO Store.
+- Perfil de carreira, atributos e progressão local.
+- Treinamento e formação da equipe.
+- Partida rápida com adversário controlado por IA básica.
+- Movimentação, passe, drible, chute e FLOW em versão inicial.
+- Salvamento local no dispositivo.
+- Ícone personalizado e interface adaptada para Android.
 
-## Limitações desta Alpha
-- A partida 2D é jogável; o modo 3D ainda não está implementado.
-- Personagens são representados por fichas textuais provisórias, sem modelos ou artes oficiais.
-- Trilha musical longa, cutscenes animadas, multiplayer e elenco completo ainda não estão incluídos.
-- O APK é de depuração, não uma publicação de loja.
+Gerar APK pelo celular
 
-Projeto de fã/protótipo não oficial. Blue Lock e seus personagens pertencem aos respectivos titulares. Para distribuição comercial, obtenha as licenças necessárias.
+1. Acesse o repositório pelo GitHub.
+2. Confira os arquivos do projeto.
+3. Abra a aba Actions.
+4. Aguarde a execução do workflow Android.
+5. Baixe o artefato "EGO-PROJECT-ALPHA-APK".
+6. Extraia o APK e instale no Android.
+
+Testar sem APK
+
+Abra "app/src/main/assets/index.html" em um navegador compatível.
+
+Limitações desta Alpha
+
+- A partida ainda possui mecânicas simplificadas.
+- A IA dos adversários é básica.
+- Não há multiplayer online.
+- O modo 3D completo ainda não está implementado.
+- Torneios completos, goleiros avançados e animações elaboradas ainda não estão disponíveis.
+- O progresso é salvo localmente no dispositivo.
+- O APK é experimental e não representa uma versão final para publicação.
+
+Sobre o projeto
+
+BLUE LOCK: EGO PROJECT é um projeto de fã, não oficial e sem vínculo com os criadores da obra Blue Lock. Personagens e elementos relacionados à franquia pertencem aos respectivos titulares.
